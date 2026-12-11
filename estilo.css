@@ -1,0 +1,43 @@
+/* Calata habla · web de calatahabla.es. Colores de la app (morado y dorado del logo). Sin tipos de letra ni nada de
+   fuera: ni cookies, ni analítica, ni peticiones a terceros. */
+:root {
+  --fondo: #F1F0F7; --hoja: #FFFFFF; --tinta: #1B1236; --apagado: #5C5A78; --linea: #DEDCEB;
+  --marca: #24115A; --marca-viva: #4B2D9F; --marca-suave: #EBE6F9; --sol: #F5B82E;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #120B26; --hoja: #1C1435; --tinta: #EDEAF7; --apagado: #ADA8C8; --linea: #332A55;
+          --marca: #CABEEF; --marca-viva: #B9A6F5; --marca-suave: #2A2050; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+a { color: var(--marca-viva); text-underline-offset: 2px; }
+a:focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; }
+.cabecera { background: #24115A; color: #FFFFFF; }
+.cabecera .dentro { display: flex; align-items: center; gap: 12px; padding-block: 14px; }
+.cabecera img { width: 40px; height: 40px; border-radius: 10px; }
+.cabecera a { color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 20px; }
+.dentro { max-width: 760px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+main.dentro { padding-block: 28px 56px; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.15; color: var(--marca); margin: 0 0 6px; text-wrap: balance; }
+h2 { font-size: 22px; line-height: 1.25; color: var(--marca); margin: 36px 0 8px; text-wrap: balance; }
+h3 { font-size: 18px; margin: 22px 0 4px; }
+p, li { max-width: 68ch; }
+ul, ol { padding-left: 22px; }
+li + li { margin-top: 4px; }
+.fecha { color: var(--apagado); font-size: 15px; margin: 0 0 18px; }
+.recuadro { background: var(--hoja); border: 1px solid var(--linea); border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+.recuadro p { margin: 6px 0; }
+.borrador { background: var(--marca-suave); border-radius: 12px; padding: 12px 16px; font-size: 15px; }
+.tabla { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; background: var(--hoja); font-size: 15px; }
+th, td { border: 1px solid var(--linea); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--marca-suave); }
+.enlaces { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; padding: 0; list-style: none; }
+.enlaces li { margin: 0; max-width: none; }
+.enlaces a { display: block; background: var(--hoja); border: 1px solid var(--linea); border-radius: 12px; padding: 14px 16px; text-decoration: none; font-weight: 700; }
+.enlaces a span { display: block; font-weight: 400; color: var(--apagado); font-size: 15px; }
+.pie { border-top: 1px solid var(--linea); color: var(--apagado); font-size: 14px; }
+.pie .dentro { padding-block: 18px 28px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.pie a { color: var(--apagado); }
