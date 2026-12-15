@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datos abiertos del mapa · Calata habla</title>
+<meta name="description" content="Los datos del mapa de Calatayud que usa la app, para descargar con licencia ODbL.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cabecera"><div class="dentro"><img src="icono.png" alt=""><a href="./">Calata habla</a></div></header>
+<main class="dentro">
+<h1>Datos abiertos del mapa</h1>
+<p class="fecha">Actualizado el 15 de diciembre de 2026</p>
+
+<p>El mapa de la app se hace con datos de © colaboradores de <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>,
+que se comparten con la licencia <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL 1.0</a>.
+Nosotros los hemos corregido y completado a mano, y esa licencia pide que lo que sale de ahí se comparta igual. Aquí lo
+tienes, gratis y con la misma licencia.</p>
+
+<h2>Para descargar</h2>
+<ul class="enlaces">
+  <li><a href="datos/calatayud-mapa.geojson" download>Calles, agua, zonas verdes y tren<span>calatayud-mapa.geojson · unos 1,1 MB · 2.301 elementos</span></a></li>
+  <li><a href="datos/calatayud-lugares.geojson" download>Lugares del mapa<span>calatayud-lugares.geojson · 180 lugares: monumentos, iglesias, plazas, parques…</span></a></li>
+  <li><a href="datos/calatayud-negocios-osm.geojson" download>Negocios con datos de OpenStreetMap<span>calatayud-negocios-osm.geojson · 53 negocios</span></a></li>
+</ul>
+
+<h2>Cómo son</h2>
+<p>Son archivos <b>GeoJSON</b>, con longitud y latitud (WGS 84), que abre cualquier programa de mapas (QGIS, geojson.io…).
+Cada archivo lleva dentro su licencia y su atribución.</p>
+<ul>
+  <li><b>Lugares</b>: los de OpenStreetMap, con el sitio y el nombre corregidos donde hacía falta y otros añadidos por
+  nosotros. Llevan su identificador y su descripción de <a href="https://www.wikidata.org/" rel="noopener">Wikidata</a> (CC0) cuando la hay.</li>
+  <li><b>Negocios</b>: solo los que tienen algo de OpenStreetMap. El campo «fuentes» dice de dónde sale cada uno
+  («osm», «aragon» para los datos abiertos del Gobierno de Aragón, «ayto» para los del Ayuntamiento de Calatayud).</li>
+</ul>
+<p>No van los edificios, que son del <a href="https://www.catastro.hacienda.gob.es/" rel="noopener">Catastro</a> (se
+pueden descargar allí), ni lo que escriben los vecinos y los comercios en la app, ni nuestros textos, fotos, audioguías y
+maquetas, que no son datos de OpenStreetMap.</p>
+
+<h2>Si los usas</h2>
+<p>Cita «© colaboradores de OpenStreetMap» y, si lo publicas, compártelo con la misma licencia ODbL. Si encuentras un
+error, lo mejor es corregirlo en <a href="https://www.openstreetmap.org/" rel="noopener">OpenStreetMap</a>, y así nos
+llega a todos. También puedes escribirnos a <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>.</p>
+</main>
+<footer class="pie"><div class="dentro">
+  <a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="condiciones.html">Condiciones de uso</a><a href="borrar-cuenta.html">Borrar tu cuenta</a><a href="datos.html">Datos abiertos</a>
+  <span>© 2026 THE GREEN PILL SOCIEDAD LIMITADA</span>
+</div></footer>
+</body>
+</html>
