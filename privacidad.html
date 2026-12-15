@@ -64,7 +64,9 @@ lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la ap
   <li><b>Los comercios</b> a los que pides algo ven el nombre que pones y lo que pides; nunca tu apodo ni tu cuenta. Si
   pides de visita, o si marcas «Dar mi teléfono al comercio», también ven tu teléfono. Cada comercio es responsable de usar esos datos solo para atenderte.</li>
   <li><b>El anunciante</b> de una oferta de empleo o servicio ve tu mensaje y tu contacto si pulsas «Me interesa» y marcas la casilla. Desde ese momento, el anunciante es el responsable de lo que haga con ellos.</li>
-  <li><b>Los administradores</b> de la app ven lo denunciado para moderarlo, sin ver correos.</li>
+  <li><b>Los administradores</b> de la app ven lo denunciado para moderarlo, sin ver correos. Entran con su contraseña y un
+  código de seguridad de su teléfono. Una foto en la que se ve de cerca una cara o una matrícula no se publica hasta que
+  un administrador la mira; si no la aprueba en 7 días, se borra.</li>
 </ul>
 <p>No vendemos ni cedemos datos a nadie, salvo que lo pida un juez o una autoridad con derecho a ello.</p>
 
@@ -72,8 +74,10 @@ lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la ap
 <p>Para funcionar usamos estos servicios, que tratan datos solo por encargo nuestro:</p>
 <ul>
   <li><b>Supabase</b>: base de datos, cuentas y fotos, guardadas en Irlanda (Unión Europea).</li>
-  <li><b>Google Cloud Vision</b>: revisa automáticamente cada foto antes de publicarla, para frenar fotos violentas o para adultos.</li>
-  <li><b>Expo</b> (Estados Unidos) y <b>Google Firebase</b>: hacen llegar los avisos al móvil (el identificador del teléfono y el texto del aviso).</li>
+  <li><b>Google Cloud Vision</b>: revisa automáticamente cada foto antes de publicarla, para frenar fotos violentas o para
+  adultos y para ver si se reconoce de cerca la cara de alguien o una matrícula. La foto no se guarda en Google. Usamos su
+  servicio general, que puede mirarla fuera de la Unión Europea, porque el europeo no busca caras.</li>
+  <li><b>Expo</b> (Estados Unidos) y <b>Google Firebase</b>: hacen llegar los avisos al móvil (el identificador del teléfono y el texto del aviso). Los avisos de pedidos que le llegan a un comercio no llevan tu nombre ni lo que pides: solo qué es y cuándo.</li>
   <li><b>Cloudflare Turnstile</b>: comprueba que no eres un robot al crear cuenta, entrar o pedir de visita (dirección IP y señales del navegador).</li>
   <li><b>Hostinger</b> (Unión Europea): manda los correos con los códigos y recibe los de soporte.</li>
 </ul>
