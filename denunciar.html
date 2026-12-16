@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avisar de algo ilegal · CalatayudHabla</title>
+<meta name="description" content="Formulario para avisar de contenido ilegal en CalatayudHabla, sin necesidad de cuenta.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="estilo.css">
+<style>
+  form { display: grid; gap: 18px; margin-top: 20px; }
+  label { font-weight: 700; display: block; margin-bottom: 6px; }
+  .ayuda { font-weight: 400; color: var(--apagado); font-size: 15px; }
+  select, input[type=text], input[type=email], textarea {
+    width: 100%; font: inherit; color: var(--tinta); background: var(--hoja); border: 1.5px solid #8A87A6;
+    border-radius: 10px; padding: 12px 14px; min-height: 48px;
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--sol); outline-offset: 1px; }
+  .casilla { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; }
+  .casilla input { width: 24px; height: 24px; margin-top: 3px; flex: none; }
+  button { font: inherit; font-weight: 800; color: #FFFFFF; background: var(--marca-viva); border: 0; border-radius: 12px;
+    padding: 14px 22px; min-height: 52px; cursor: pointer; justify-self: start; }
+  button:disabled { opacity: .6; cursor: default; }
+  button:focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; }
+  .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .error { color: #B01E5A; font-weight: 700; }
+  .hecho { background: var(--marca-suave); border-radius: 14px; padding: 18px; }
+  .urgente { border-left: 4px solid #B01E5A; }
+</style>
+</head>
+<body>
+<header class="cabecera"><div class="dentro"><img src="icono.png" alt=""><a href="./">CalatayudHabla</a></div></header>
+<main class="dentro">
+<h1>Avisar de algo ilegal</h1>
+<p class="fecha">No hace falta tener cuenta. Lo revisa una persona del equipo de moderación.</p>
+
+<div class="recuadro urgente">
+<p><b>Si alguien está en peligro ahora mismo, llama al 112.</b></p>
+</div>
+
+<p>Si tienes cuenta y algo no cumple las normas de la app, también puedes usar «Denunciar» dentro de la app. Este
+formulario es para lo que creas que es <b>ilegal</b>.</p>
+
+<form id="formulario" novalidate>
+  <div>
+    <label for="donde">Dónde está</label>
+    <select id="donde" name="donde" required>
+      <option value="">Elige…</option>
+      <option value="mapa">Un aviso del mapa</option>
+      <option value="negocios">Un negocio o su ficha</option>
+      <option value="novedades">Novedades (un evento)</option>
+      <option value="foro">El foro</option>
+      <option value="debate">El debate</option>
+      <option value="empleo">Empleo</option>
+      <option value="servicios">Servicios</option>
+      <option value="otra">Otro sitio</option>
+    </select>
+  </div>
+  <div>
+    <label for="que">Qué es <span class="ayuda">(el título o el texto, el apodo de quien lo publicó, la fecha, la calle…)</span></label>
+    <textarea id="que" name="que" maxlength="1000" required></textarea>
+  </div>
+  <div>
+    <label for="motivo">Por qué crees que es ilegal</label>
+    <select id="motivo" name="motivo" required>
+      <option value="">Elige…</option>
+      <option value="peligro">Pone en peligro la vida o la seguridad de alguien</option>
+      <option value="menores">Abusos a menores</option>
+      <option value="odio">Odio o discriminación</option>
+      <option value="amenazas">Amenazas, acoso o violencia</option>
+      <option value="datos">Datos personales o fotos de alguien sin permiso</option>
+      <option value="engano">Estafa o engaño</option>
+      <option value="difamacion">Mentiras que dañan a alguien</option>
+      <option value="derechos">Copia algo con derechos de autor o una marca</option>
+      <option value="otra">Otra cosa ilegal</option>
+    </select>
+  </div>
+  <div>
+    <label for="explicacion">Explícalo <span class="ayuda">(qué ley o derecho crees que incumple, si lo sabes)</span></label>
+    <textarea id="explicacion" name="explicacion" maxlength="3000" required></textarea>
+  </div>
+  <div>
+    <label for="nombre">Tu nombre <span class="ayuda" id="ayudaMenores">(si es un abuso a menores, puedes dejarlo en blanco)</span></label>
+    <input type="text" id="nombre" name="nombre" maxlength="80" autocomplete="name">
+  </div>
+  <div>
+    <label for="correo">Tu correo <span class="ayuda">(para confirmarte que lo hemos recibido y decirte qué decidimos)</span></label>
+    <input type="email" id="correo" name="correo" maxlength="120" autocomplete="email">
+  </div>
+  <div class="trampa" aria-hidden="true">
+    <label for="web">No rellenar</label><input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+  </div>
+  <label class="casilla"><input type="checkbox" id="buena_fe" name="buena_fe" required>
+    <span>Declaro de buena fe que, según mi conocimiento, la información y los motivos que aporto son precisos y completos.</span></label>
+  <p class="ayuda">Guardamos tu nombre, tu correo y lo que escribes para tramitar el aviso, durante 6 meses desde que lo
+  decidimos. No se lo damos a quien publicó lo denunciado. Más en la <a href="privacidad.html">política de privacidad</a>.</p>
+  <p id="error" class="error" role="alert" hidden></p>
+  <button type="submit" id="enviar">Enviar</button>
+</form>
+
+<div id="hecho" class="hecho" role="status" hidden tabindex="-1">
+  <h2 style="margin-top:0">Recibido</h2>
+  <p>Tu aviso tiene la referencia <b id="ref"></b>. Lo revisaremos lo antes posible.</p>
+  <p id="hechoCorreo">Te hemos mandado un correo con la referencia y te escribiremos con lo que decidamos.</p>
+</div>
+
+<p>También puedes escribir a <a href="mailto:soporte@calatahabla.es?subject=Contenido%20ilegal">soporte@calatahabla.es</a>.
+Si algo pone en peligro la vida o la seguridad de alguien, avisaremos enseguida a la policía.</p>
+</main>
+<footer class="pie"><div class="dentro">
+  <a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="condiciones.html">Condiciones de uso</a><a href="borrar-cuenta.html">Borrar tu cuenta</a><a href="datos.html">Datos abiertos</a><a href="accesibilidad.html">Accesibilidad</a><a href="denunciar.html">Avisar de algo ilegal</a>
+  <span>© 2026 THE GREEN PILL SOCIEDAD LIMITADA</span>
+</div></footer>
+<script>
+(function () {
+  // La dirección y la clave pública de la app (no son secretas: lo que protege los datos está en el servidor).
+  var URL_FUNCION = 'https://txyetmmqupnngbnffyne.supabase.co/functions/v1/denuncias';
+  var CLAVE_PUBLICA = 'sb_publishable_rcdKMPImhezZvxubkjXD0A_NN9uI693';
+  var f = document.getElementById('formulario');
+  var error = document.getElementById('error');
+  var boton = document.getElementById('enviar');
+  var donde = new URLSearchParams(location.search).get('donde');
+  if (donde && f.donde.querySelector('option[value="' + donde.replace(/[^a-z]/g, '') + '"]')) f.donde.value = donde;
+
+  function fallo(t, campo) {
+    error.textContent = t;
+    error.hidden = false;
+    if (campo) campo.focus();
+  }
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    error.hidden = true;
+    var menores = f.motivo.value === 'menores';
+    var correo = f.correo.value.trim();
+    if (!f.donde.value) return fallo('Elige dónde está.', f.donde);
+    if (f.que.value.trim().length < 5) return fallo('Di qué es, para que podamos encontrarlo.', f.que);
+    if (!f.motivo.value) return fallo('Elige por qué crees que es ilegal.', f.motivo);
+    if (f.explicacion.value.trim().length < 10) return fallo('Explícalo un poco más.', f.explicacion);
+    if (!menores && f.nombre.value.trim().length < 2) return fallo('Pon tu nombre.', f.nombre);
+    if ((!menores || correo) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)) return fallo('Pon un correo válido.', f.correo);
+    if (!f.buena_fe.checked) return fallo('Marca la casilla de buena fe.', f.buena_fe);
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    fetch(URL_FUNCION, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', apikey: CLAVE_PUBLICA },
+      body: JSON.stringify({
+        donde: f.donde.value, que: f.que.value, motivo: f.motivo.value, explicacion: f.explicacion.value,
+        nombre: f.nombre.value, correo: correo, buena_fe: f.buena_fe.checked, web: f.web.value
+      })
+    }).then(function (r) { return r.json().catch(function () { return {}; }); }).then(function (j) {
+      if (!j || !j.id) throw new Error(j && j.error ? j.error : 'No se ha podido enviar. Vuelve a intentarlo o escribe a soporte@calatahabla.es.');
+      document.getElementById('ref').textContent = 'n.º ' + j.id;
+      if (!correo) document.getElementById('hechoCorreo').hidden = true;
+      f.hidden = true;
+      var hecho = document.getElementById('hecho');
+      hecho.hidden = false;
+      hecho.focus();
+    }).catch(function (e) {
+      fallo(e && e.message && e.message !== 'Failed to fetch' ? e.message : 'No hay conexión. Vuelve a intentarlo o escribe a soporte@calatahabla.es.');
+      boton.disabled = false;
+      boton.textContent = 'Enviar';
+    });
+  });
+})();
+</script>
+</body>
+</html>
