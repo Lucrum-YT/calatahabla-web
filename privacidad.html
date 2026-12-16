@@ -68,7 +68,11 @@ lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la ap
 <ul>
   <li><b>Los demás vecinos</b> ven tu apodo, tus puntos y lo que publicas. Nunca ven tu correo.</li>
   <li><b>Los comercios</b> a los que pides algo ven el nombre que pones y lo que pides; nunca tu apodo ni tu cuenta. Si
-  pides de visita, o si marcas «Dar mi teléfono al comercio», también ven tu teléfono. Cada comercio es responsable de usar esos datos solo para atenderte.</li>
+  pides de visita, o si marcas «Dar mi teléfono al comercio», también ven tu teléfono. Cada comercio es responsable de usar esos datos solo para atenderte.
+  Desde que recibe tu petición, el comercio es <b>responsable aparte</b> de esos datos: lo que haga con ellos fuera de la
+  app (apuntarte en su agenda, llamarte) es cosa suya, y tus derechos sobre eso se los pides a él; si nos escribes a
+  nosotros, se lo pasamos. Si fuiste tú quien llamó por teléfono y el comercio te apuntó en la app, el responsable de esos
+  datos es el comercio y nosotros solo los guardamos por encargo suyo.</li>
   <li><b>El anunciante</b> de una oferta de empleo o servicio ve tu mensaje y tu contacto si pulsas «Me interesa» y marcas la casilla. Desde ese momento, el anunciante es el responsable de lo que haga con ellos.</li>
   <li><b>Los administradores y moderadores</b> de la app ven lo denunciado para moderarlo, sin ver correos. Entran con su contraseña y un
   código de seguridad de su teléfono. Una foto en la que se ve de cerca una cara o una matrícula no se publica hasta que
@@ -87,6 +91,9 @@ obligación legal.</p>
   servicio general, que puede mirarla fuera de la Unión Europea, porque el europeo no busca caras.</li>
   <li><b>Google Gemini</b>: solo para comercios, lee la foto de su carta para pasarla a texto. Le llega la foto de la carta.</li>
   <li><b>Expo</b> y <b>Google Firebase</b> (los dos, de Estados Unidos): hacen llegar los avisos al móvil (el identificador del teléfono y el texto del aviso). Los avisos de pedidos que le llegan a un comercio no llevan tu nombre ni lo que pides: solo qué es y cuándo.</li>
+  <li><b>Expo</b>, además, nos sirve las actualizaciones de la app: al abrirla (y al volver a ella pasado un rato), tu
+  teléfono pregunta a sus servidores si hay una versión nueva y la baja. Ven la dirección IP de tu teléfono, que es
+  Android y qué versión de la app llevas; no ven tu cuenta ni lo que haces en la app.</li>
   <li><b>Cloudflare Turnstile</b>: comprueba que no eres un robot al crear cuenta, entrar o pedir de visita (dirección IP y señales del navegador).</li>
   <li><b>Hostinger</b> (Unión Europea): manda los correos con los códigos y recibe los de soporte, con sus mensajes y adjuntos.</li>
   <li><b>GitHub Pages</b> (Estados Unidos): aloja esta web. No tiene formularios ni cookies, pero guarda la dirección IP de
@@ -97,7 +104,7 @@ obligación legal.</p>
 <tbody>
 <tr><td>Supabase</td><td>Irlanda (UE); su soporte, también fuera</td><td>Cláusulas contractuales tipo de la Comisión Europea</td></tr>
 <tr><td>Google (Cloud Vision, Gemini y Firebase)</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
-<tr><td>Expo</td><td>Estados Unidos</td><td>Cláusulas contractuales tipo</td></tr>
+<tr><td>Expo (avisos al móvil y actualizaciones)</td><td>Estados Unidos</td><td>Cláusulas contractuales tipo</td></tr>
 <tr><td>Cloudflare</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
 <tr><td>Hostinger</td><td>Unión Europea</td><td>No sale de la UE</td></tr>
 <tr><td>GitHub</td><td>Estados Unidos</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
@@ -108,6 +115,32 @@ obligación legal.</p>
 Ministerio). Ven la dirección IP de tu teléfono, como cualquier página web, y siempre el mismo punto o código: el de
 la ciudad de Calatayud, nunca tu posición. La farmacia de guardia la calcula la
 app con el calendario del Ayuntamiento, sin preguntar a nadie.</p>
+
+<h2 id="automatico">Lo que se decide solo</h2>
+<p>Algunas cosas las hace la app sola, con reglas fijas y sin que nadie las mire en ese momento. No hay ninguna que
+decida sobre ti con efectos jurídicos sin que puedas pedir que la mire una persona:</p>
+<ul>
+  <li><b>Filtro de palabras y de datos personales:</b> no deja publicar textos con insultos de una lista o con teléfonos,
+  matrículas, DNI o correos. Lo que no se publica no se guarda.</li>
+  <li><b>Revisión de fotos</b> (Google Cloud Vision): rechaza las violentas o para adultos y deja esperando a un moderador
+  las que muestran de cerca una cara o una matrícula.</li>
+  <li><b>Ocultar por denuncias:</b> con 3 denuncias de cuentas con unos días (1 si quien publica tiene una cuenta de menos
+  de 3 días, en el foro y el debate), se oculta hasta que lo mira un moderador. Te avisamos al ocultarse y otra vez cuando
+  decide.</li>
+  <li><b>Fiabilidad de quien denuncia:</b> si en 3 meses una cuenta lleva 3 o más denuncias que un moderador dio por
+  equivocadas, y son más que las acertadas, sus denuncias dejan de ocultar nada solas (las mira antes un moderador). No le
+  quita nada más.</li>
+  <li><b>Avisos del mapa:</b> se cierran o vuelven a salir según lo que digan los vecinos que están cerca, y caducan si nadie
+  dice que siguen. Los puntos se ganan y se pierden con reglas fijas, explicadas en la guía «Cómo funciona».</li>
+  <li><b>Pedidos:</b> lo que el comercio no contesta a tiempo se anula solo. Con 3 «No vino» en 90 días, en al menos 2
+  comercios distintos, la cuenta pasa un mes sin poder pedir; quien pide de visita lo pierde con uno. El «No vino» lo marca
+  el comercio, no la app.</li>
+  <li><b>Topes:</b> límites de acciones, avisos o anuncios al día para frenar abusos; al pasarlos, se espera.</li>
+</ul>
+<p>Si algo de esto te afecta y no estás de acuerdo, pídenos que lo mire una persona: en «Tú › Decisiones de moderación»
+(«No estoy de acuerdo») o en <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>. Lo revisará alguien del
+equipo, podrás explicar tu punto de vista y, si nos equivocamos, lo deshacemos. Las reglas están en las
+<a href="condiciones.html">condiciones de uso</a> y en la guía de la app.</p>
 
 <h2>Edad</h2>
 <p>Para crear una cuenta hay que tener 14 años o más. Si sabemos que una cuenta es de alguien menor, la borraremos.</p>
