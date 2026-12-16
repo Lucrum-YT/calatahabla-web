@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Firma de correo · CalatayudHabla</title>
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+  .campos { display: grid; gap: 12px; margin: 18px 0; }
+  .campos label { display: grid; gap: 4px; font-weight: 700; font-size: 15px; }
+  .campos input { font: inherit; padding: 10px 12px; border: 1px solid #7C7996; border-radius: 10px; background: var(--hoja); color: var(--tinta); }
+  .muestra { background: #FFFFFF; color: #1B1236; border: 1px solid var(--linea); border-radius: 14px; padding: 22px; margin: 18px 0; overflow-x: auto; }
+  .copiar { font: inherit; font-weight: 800; background: var(--sol); color: #24115A; border: 0; border-bottom: 3px solid #BD880F; border-radius: 12px; padding: 12px 20px; min-height: 48px; cursor: pointer; }
+  .hecho { color: var(--apagado); font-size: 15px; margin-left: 10px; }
+  .imagenes { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .imagenes img { width: 96px; height: 96px; border-radius: 50%; }
+</style>
+</head>
+<body>
+<header class="cabecera"><div class="dentro"><img src="../icono.png" alt=""><a href="../">CalatayudHabla</a></div></header>
+<main class="dentro">
+<h1>Firma de correo</h1>
+
+<div class="campos">
+  <label>Nombre <input id="nombre" value="Tu nombre" autocomplete="name"></label>
+  <label>Cargo (si lo quieres poner) <input id="cargo" value="" placeholder="Por ejemplo: Cofundador"></label>
+  <label>Teléfono (si lo quieres poner) <input id="telefono" value="" placeholder="Por ejemplo: 600 000 000" inputmode="tel"></label>
+</div>
+
+<div class="muestra" id="firma"></div>
+
+<p><button class="copiar" id="copiar" type="button">Copiar la firma</button><span class="hecho" id="hecho" role="status"></span></p>
+
+<h2>Foto del remitente</h2>
+<div class="imagenes">
+  <img src="avatar.png" alt="Icono de CalatayudHabla">
+  <a href="avatar.png" download="calatayudhabla.png">Descargar la imagen (512 × 512)</a>
+</div>
+</main>
+
+<script>
+(function () {
+  var BASE = 'https://calatahabla.es/firma/';
+  function esc(t) {
+    return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  var gris = 'color:#5C5A78;';
+  var enlace = 'color:#4B2D9F;text-decoration:none;';
+  function firma() {
+    var nombre = document.getElementById('nombre').value.trim();
+    var cargo = document.getElementById('cargo').value.trim();
+    var tel = document.getElementById('telefono').value.trim();
+    var telLimpio = tel.replace(/[^0-9+]/g, '');
+    var contacto = '<a href="mailto:soporte@calatahabla.es" style="' + enlace + '">soporte@calatahabla.es</a>' +
+      '&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://calatahabla.es" style="' + enlace + '">calatahabla.es</a>' +
+      (tel ? '&nbsp;&nbsp;·&nbsp;&nbsp;<a href="tel:' + esc(telLimpio) + '" style="' + enlace + '">' + esc(tel) + '</a>' : '');
+    return '<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#1B1236;">' +
+      '<tr>' +
+        '<td style="padding:0 14px 0 0;vertical-align:top;">' +
+          '<a href="https://calatahabla.es"><img src="' + BASE + 'logo.png" width="64" height="64" alt="CalatayudHabla" style="display:block;border:0;width:64px;height:64px;"></a>' +
+        '</td>' +
+        '<td style="padding:0 0 0 14px;border-left:3px solid #F5B82E;vertical-align:top;">' +
+          (nombre ? '<div style="font-size:16px;font-weight:bold;line-height:20px;">' + esc(nombre) + '</div>' : '') +
+          (cargo ? '<div style="font-size:13px;line-height:18px;' + gris + '">' + esc(cargo) + '</div>' : '') +
+          '<div style="font-size:18px;font-weight:bold;line-height:24px;padding-top:6px;"><span style="color:#24115A;">Calatayud</span><span style="color:#BD880F;">Habla</span></div>' +
+          '<div style="font-size:13px;line-height:18px;' + gris + '">La app de Calatayud: rutas, audioguías, maquetas 3D y comercios</div>' +
+          '<div style="font-size:13px;line-height:18px;padding-top:6px;">' + contacto + '</div>' +
+        '</td>' +
+      '</tr>' +
+      '<tr><td colspan="2" style="padding:12px 0 0 0;font-size:11px;line-height:15px;color:#8A88A3;">THE GREEN PILL SOCIEDAD LIMITADA · Zaragoza</td></tr>' +
+    '</table>';
+  }
+  var caja = document.getElementById('firma');
+  function pintar() { caja.innerHTML = firma(); }
+  ['nombre', 'cargo', 'telefono'].forEach(function (id) { document.getElementById(id).addEventListener('input', pintar); });
+  pintar();
+
+  var hecho = document.getElementById('hecho');
+  function copiarSeleccionando() {
+    var r = document.createRange();
+    r.selectNodeContents(caja);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    var bien = false;
+    try { bien = document.execCommand('copy'); } catch (e) { bien = false; }
+    s.removeAllRanges();
+    return bien;
+  }
+  document.getElementById('copiar').addEventListener('click', function () {
+    var html = firma();
+    var texto = caja.innerText;
+    var listo = function () { hecho.textContent = 'Copiada. Pégala en el apartado «Firma» de tu correo.'; };
+    var mal = function () {
+      if (copiarSeleccionando()) listo();
+      else hecho.textContent = 'No se ha podido copiar: selecciona la firma con el ratón y copia (Ctrl + C).';
+    };
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([texto], { type: 'text/plain' })
+      })]).then(listo, mal);
+    } else {
+      mal();
+    }
+  });
+})();
+</script>
+</body>
+</html>
