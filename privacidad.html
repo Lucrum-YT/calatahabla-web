@@ -12,7 +12,7 @@
 <header class="cabecera"><div class="dentro"><img src="icono.png" alt=""><a href="./">CalatayudHabla</a></div></header>
 <main class="dentro">
 <h1>Política de privacidad</h1>
-<p class="fecha">Versión 2 · 16 de diciembre de 2026</p>
+<p class="fecha">Versión 3 · 20 de diciembre de 2026</p>
 
 <p>Esta página explica qué datos tuyos usa la app <b>CalatayudHabla</b>, para qué, cuánto tiempo los guardamos, con quién
 se comparten y cómo puedes pedir que los veas, cambies o borres.</p>
@@ -22,11 +22,15 @@ compartirlo es opcional. No hay publicidad. La app sí guarda algunas cosas de l
 puntos, la fiabilidad de los avisos y registros técnicos de seguridad, como se explica abajo.</p>
 
 <div class="recuadro" id="primera-version">
-<p><b>Por ahora, solo la parte de turismo.</b> La versión de la app que se publica primero es el mapa, con el turismo y
-los negocios, y se usa sin cuenta: no te pide ningún dato. De esta página, lo que vale para ella es lo de usar la app sin
-cuenta: la ubicación en tu teléfono, lo que el teléfono guarda (<a href="#telefono">mira aquí</a>), el formulario para
-avisar de algo ilegal y los proveedores que sirven el mapa, los datos y las actualizaciones. Lo de la agenda, las cuentas, los avisos,
-el foro, el debate, el empleo y los pedidos se aplicará cuando esas partes lleguen a la app, y te lo diremos.</p>
+<p><b>Por ahora, solo la parte de turismo.</b> Esta versión permite consultar el mapa, las rutas, las audioguías, las
+maquetas, los negocios y la farmacia de guardia sin registrarte. Puedes usar el mapa sin ubicación; si la activas, la app
+la usa en el teléfono y no la manda a nadie. Las descargas y las actualizaciones generan datos técnicos (la dirección IP
+y, en las actualizaciones, un número de la instalación) que detallamos más abajo, en «<a href="#proveedores">Proveedores que nos
+ayudan</a>». Todavía no se admiten pedidos ni publicaciones: lo único que puedes mandarnos es un correo a soporte o un
+aviso de algo ilegal con el <a href="denunciar.html">formulario de la web</a>. De esta página, lo que vale para esta
+versión es eso, lo que el teléfono guarda (<a href="#telefono">mira aquí</a>) y los proveedores que sirven los datos, las
+descargas y las actualizaciones. Lo de la agenda, las cuentas, los avisos, el foro, el debate, el empleo y los pedidos se
+aplicará cuando esas partes lleguen a la app, y te lo diremos.</p>
 </div>
 
 <h2>Quién es el responsable</h2>
@@ -94,7 +98,7 @@ lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la ap
 publicaciones y a los proveedores necesarios para cada función. Podemos comunicarlos a autoridades cuando exista
 obligación legal.</p>
 
-<h2>Proveedores que nos ayudan</h2>
+<h2 id="proveedores">Proveedores que nos ayudan</h2>
 <p>Para funcionar usamos estos servicios, que tratan datos por encargo nuestro:</p>
 <ul>
   <li><b>Supabase</b>: base de datos, cuentas y fotos, guardadas en Irlanda (Unión Europea).</li>
@@ -105,13 +109,19 @@ obligación legal.</p>
   Es inteligencia artificial y puede equivocarse: no guarda nada en la app por sí sola, y el comercio repasa la lista (lo
   dudoso sale marcado) antes de añadirla. No se usa para decidir nada sobre nadie.</li>
   <li><b>Expo</b> y <b>Google Firebase</b> (los dos, de Estados Unidos): hacen llegar los avisos al móvil (el identificador del teléfono y el texto del aviso). Los avisos de pedidos que le llegan a un comercio no llevan tu nombre ni lo que pides: solo qué es y cuándo.</li>
-  <li><b>Expo</b>, además, nos sirve las actualizaciones de la app: al abrirla (y al volver a ella pasado un rato), tu
-  teléfono pregunta a sus servidores si hay una versión nueva y la baja. Ven la dirección IP de tu teléfono, que es
-  Android y qué versión de la app llevas; no ven tu cuenta ni lo que haces en la app.</li>
+  <li><b>Expo</b> (Estados Unidos), además, nos sirve las actualizaciones de la app: al abrirla (y al volver a ella
+  pasado un rato), tu teléfono pregunta a sus servidores si hay una versión nueva y la baja. Con cada pregunta le llegan
+  la dirección IP, el sistema del teléfono, la versión de la app, un número de la instalación que la app crea al azar (no
+  sale del teléfono ni de tu cuenta) y, si una actualización falló al arrancar, el texto de ese fallo. Sirve para que la
+  actualización llegue, para saber en cuántos teléfonos se ha instalado o ha fallado y para repartirla por tandas. Expo
+  borra los registros con el texto del fallo a los 3 días; de lo demás guarda un registro de cada pregunta según su
+  contrato. No ve tu cuenta ni lo que haces en la app, y no se usa para publicidad. No es opcional: sin eso la app no se
+  actualiza.</li>
   <li><b>Cloudflare Turnstile</b>: comprueba que no eres un robot al crear cuenta, entrar o pedir de visita (dirección IP y señales del navegador).</li>
   <li><b>Hostinger</b> (Unión Europea): manda los correos con los códigos y recibe los de soporte, con sus mensajes y adjuntos.</li>
-  <li><b>GitHub Pages</b> (Estados Unidos): aloja esta web. No tiene formularios ni cookies, pero guarda la dirección IP de
-  quien la visita por seguridad.</li>
+  <li><b>GitHub Pages</b> (Estados Unidos): aloja esta web, que no usa cookies. Guarda la dirección IP de quien la visita,
+  por seguridad. El formulario para avisar de algo ilegal está en esta web, pero lo que escribes no va a GitHub: va
+  directamente a nuestro servidor (Supabase, en la Unión Europea).</li>
 </ul>
 <div class="tabla"><table>
 <thead><tr><th>Proveedor</th><th>Dónde puede tratar datos</th><th>Garantía</th></tr></thead>
@@ -201,7 +211,9 @@ necesita para funcionar:</p>
   <li>pequeñas marcas para no repetirte lo que ya viste: la bienvenida, el permiso de ubicación ofrecido y el contacto que
   pusiste la última vez en «Me interesa».</li>
 </ul>
-<p>Todo se borra al desinstalar la app; lo de tu cuenta, también al salir de ella.</p>
+<p>Todo se borra al desinstalar la app o al borrar sus datos en los ajustes del teléfono (Ajustes › Aplicaciones ›
+CalatayudHabla › Almacenamiento › Borrar datos); lo de tu cuenta, también al salir de ella. La app no entra en la copia
+de seguridad automática del teléfono: si cambias de móvil, no pasa al nuevo.</p>
 
 <h2 id="notificaciones">Notificaciones</h2>
 <p>Solo te mandamos notificaciones si lo permites en el teléfono, y nunca son publicidad: son de lo tuyo (tus avisos, tus
@@ -221,13 +233,15 @@ será el nuevo responsable de tus datos, y podrás borrar tu cuenta antes si no 
 avisaremos al menos 30 días antes y borraremos los datos cuando acaben los plazos de esta política.</p>
 
 <h2 id="english">In English (for visitors)</h2>
-<p>CalatayudHabla is run by THE GREEN PILL SOCIEDAD LIMITADA (Zaragoza, Spain). If you book or order as a visitor, we
-keep your name and phone number only so the business can serve you, and we delete them with your hidden account 14 days
-after your last request. The business you order from sees them and is responsible for how it uses them. We do not sell
-your data or show ads. You can ask to access or delete your data at
-<a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> (we answer in English) and complain to the
-<a href="https://www.aepd.es/en" rel="noopener">Spanish Data Protection Agency</a>. The Spanish text above is the
-binding version.</p>
+<p>CalatayudHabla is run by THE GREEN PILL SOCIEDAD LIMITADA (Zaragoza, Spain). The version available today lets you
+browse the map, walking routes, audio guides, 3D models, local businesses and the duty pharmacy without signing up. You
+can use the map without your location; if you turn it on, it is only used on your phone. Downloads and app updates
+create technical data (your IP address and, for updates, a random installation number sent to Expo) explained above.
+You cannot book, order or post anything yet. When bookings arrive, a visitor's name and phone number will be kept only so
+the business can serve them, and deleted 14 days after the last request. We do not sell your data or show ads. You can
+ask to access or delete your data at <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> (we answer in
+English) and complain to the <a href="https://www.aepd.es/en" rel="noopener">Spanish Data Protection Agency</a>. The
+Spanish text above is the binding version.</p>
 </main>
 <footer class="pie"><div class="dentro">
   <a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="condiciones.html">Condiciones de uso</a><a href="borrar-cuenta.html">Borrar tu cuenta</a><a href="datos.html">Datos abiertos</a><a href="accesibilidad.html">Accesibilidad</a><a href="denunciar.html">Avisar de algo ilegal</a>
