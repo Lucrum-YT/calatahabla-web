@@ -12,54 +12,61 @@
 <header class="cabecera"><div class="dentro"><img src="icono.png" alt=""><a href="./">CalatayudHabla</a></div></header>
 <main class="dentro">
 <h1>Declaración de accesibilidad</h1>
-<p class="fecha">Versión 2 · 16 de diciembre de 2026</p>
+<p class="fecha">Versión 3 · 27 de diciembre de 2026</p>
 
-<p>THE GREEN PILL SOCIEDAD LIMITADA quiere que su app para Android, CalatayudHabla, la pueda usar
-todo el mundo, también quien usa el lector de pantalla, la letra grande o tiene dificultades para ver, oír o mover las
-manos. Para una app privada como esta, la declaración del Real Decreto 1112/2018 parece voluntaria; la hacemos
-siguiendo su modelo, que pide a las administraciones la norma UNE-EN 301 549:2022 (que incluye las pautas WCAG 2.1,
-nivel AA, y otros requisitos).</p>
+<p>Queremos que CalatayudHabla la pueda usar todo el mundo, también quien usa el lector de pantalla, la letra grande o tiene
+dificultades para ver, oír o mover las manos. La app es de THE GREEN PILL SOCIEDAD LIMITADA.</p>
+<p>Somos una empresa muy pequeña. Aunque la declaración formal del Real Decreto 1112/2018 parece voluntaria para nosotros, trabajamos para
+cumplir sus criterios, que el Real Decreto 193/2023 (artículo 14.2) extiende a las aplicaciones privadas. La referencia es la norma
+UNE-EN 301 549:2022, que incluye las pautas WCAG 2.1, nivel AA.</p>
+<p>Escribimos con frases cortas y palabras corrientes. Si algo no se entiende, dínoslo en
+<a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> y te lo explicamos de otra forma.</p>
 
-<h2>Situación de cumplimiento</h2>
-<p class="recuadro">Esta es una <b>autoevaluación preliminar del código</b>, pendiente de pruebas con personas usuarias y
-con TalkBack en un móvil de verdad. Por eso todavía no declaramos un nivel de conformidad con la norma UNE-EN 301 549:2022.</p>
+<h2>En qué punto está</h2>
+<p class="recuadro">Esta es una <b>revisión hecha por nosotros</b>. Falta una prueba completa, pantalla por pantalla, y pruebas con personas
+usuarias. Por eso todavía no declaramos que la app cumpla la norma.</p>
 
-<h2>Lo que hemos revisado en el código</h2>
+<h2>Lo que hemos revisado</h2>
 <ul>
-  <li>Todos los botones, campos de texto, casillas, interruptores y pestañas tienen nombre, función y estado para el lector de pantalla (TalkBack).</li>
-  <li>El texto tiene buen contraste con su fondo (4,5 a 1 o más; entre 4,6 y 17,7 a 1), y los bordes de los campos se distinguen.</li>
-  <li>Los botones miden como mínimo 44 puntos de alto.</li>
-  <li>La app sigue el tamaño de letra del teléfono, hasta el doble, salvo lo que se dice más abajo.</li>
-  <li>Las fotos de los lugares, de los avisos y de los comercios, y los gráficos del marcador, tienen descripción.</li>
-  <li>Los mensajes que aparecen solos (avisos breves y errores) los dice el lector de pantalla; con él encendido, los avisos breves duran el doble.</li>
-  <li>Todas las ventanas se cierran con un botón «Cerrar» y con el botón «atrás» del teléfono; arrastrar no es la única forma de hacerlo.</li>
-  <li>El mapa se acerca y se aleja con botones, y todo lo que hay en él se encuentra con el buscador (la lupa), que lo lee el lector de pantalla.</li>
+  <li>Los botones, campos de texto, casillas y pestañas tienen nombre para el lector de pantalla (TalkBack).</li>
+  <li>Con el lector encendido, sale «Ver el mapa en lista»: los mismos sitios del mapa, por grupos y del más cercano al más lejano.</li>
+  <li>Con el lector encendido, cada maqueta en 3D se cuenta con palabras. Además, todas se mueven con los dedos o con botones.</li>
+  <li>Los avisos breves los dice el lector, duran más con él encendido y respetan el tiempo que pongas en los ajustes de accesibilidad de Android. También con él, los
+  últimos se pueden volver a leer en «Más › Últimos mensajes».</li>
+  <li>El texto tiene buen contraste con su fondo (4,5 a 1 o más), y los bordes de los campos se distinguen.</li>
+  <li>La mayoría de los botones miden 44 puntos de alto o más. Algunos pequeños se quedan en unos 40.</li>
+  <li>La app sigue el tamaño de letra del teléfono, hasta el doble en casi todas partes. Lo que falta está más abajo.</li>
+  <li>Las fotos de los lugares tienen descripción.</li>
+  <li>Las ventanas se cierran con un botón y con el botón «atrás» del teléfono; arrastrar no es la única forma.</li>
+  <li>El mapa se acerca y se aleja con botones, y lo que hay en él se encuentra con el buscador (la lupa).</li>
   <li>Lo que se mueve solo se para si el teléfono pide reducir el movimiento, y la audioguía no suena si no la pones tú.</li>
-  <li>Los errores dicen en castellano llano qué falta y cómo arreglarlo.</li>
+  <li>La parte de turismo está en español, inglés y francés.</li>
 </ul>
 
 <h2>Lo que todavía no es accesible</h2>
-<p>Estas partes sabemos que no cumplen todavía las pautas. Las estamos arreglando:</p>
 <ul>
-  <li><b>Maquetas en 3D</b>: no tienen una descripción larga de lo que se ve (pauta 1.1.1). Cada una lleva debajo una nota de lo que muestra, y se mueven con los dedos o con sus botones.</li>
   <li><b>Pantalla girada</b>: la app solo funciona en vertical (pauta 1.3.4).</li>
-  <li><b>Letra grande</b>: los nombres escritos sobre el mapa no crecen con la letra del teléfono, y la tarjeta flotante de las rutas crece hasta algo más de una vez y media, para no tapar el mapa (pauta 1.4.4). Los nombres del mapa se pueden leer en la lupa, y lo de la tarjeta, en la lista de rutas y en las fichas.</li>
-  <li><b>Mensajes breves</b>: se van solos al cabo de unos segundos (pauta 2.2.1). Muchos errores se quedan escritos en su ventana, pero otros solo salen esos segundos.</li>
-  <li><b>Fotos y carteles que suben los vecinos y los comercios</b>: no llevan una descripción escrita por quien los sube (pauta 1.1.1).</li>
-  <li><b>Comprobación de que no eres un robot</b> (al crear la cuenta o entrar): si no puedes pasarla, escríbenos y te ayudamos a entrar.</li>
+  <li><b>Letra grande</b>: los nombres escritos sobre el mapa no crecen, y la tarjeta de las rutas crece hasta algo más de una vez y media (pauta 1.4.4).
+  Con la letra muy grande, algunos textos se cortan en la lista de rutas, en la lupa y en alguna ventana. Los nombres enteros están en la ficha de cada
+  sitio.</li>
+  <li><b>Mensajes breves</b>: se van solos al cabo de unos segundos (pauta 2.2.1). Sin el lector encendido no se pueden volver a leer.</li>
+  <li><b>Agenda</b>: en los eventos con cartel o descripción, el lector no dice el día ni el sitio hasta que se abren.</li>
+  <li><b>Fotos de los carteles</b>: no llevan descrito todo lo que pone en ellos (pauta 1.1.1).</li>
 </ul>
+<p><b>De lo que llegará más adelante</b>, ya sabemos que falta esto: para poner un aviso en otro sitio hay que arrastrar el mapa; las fotos que suban
+los vecinos y los comercios no llevarán una descripción escrita por ellos; y al crear la cuenta habrá una comprobación de que no eres un robot. Si no puedes
+con algo de eso, te ayudaremos por correo.</p>
 
 <h2>Lo que no está a nuestro alcance</h2>
 <ul>
   <li>Las páginas de fuera que se abren desde la app (noticias de los medios, webs de los comercios, Google Play…).</li>
-  <li>Lo que escriben los vecinos y los comercios.</li>
-  <li>El mapa como dibujo: lo que contiene se da de forma accesible en la lupa (el Real Decreto 1112/2018 deja fuera los mapas en línea cuando es así).</li>
+  <li>El mapa como dibujo: lo que contiene se da de otra forma, en la lupa y en la lista.</li>
 </ul>
 
 <h2>Cómo se ha hecho esta declaración</h2>
-<p>La hemos hecho nosotros mismos el 15 de diciembre de 2026, revisando el código de la app pantalla por pantalla y
-calculando los contrastes de sus colores. Todavía no la hemos comprobado con TalkBack en un móvil de verdad ni la ha
-revisado nadie de fuera. La revisaremos cada año y cada vez que cambie algo importante.</p>
+<p>La hemos hecho nosotros en diciembre de 2026, revisando el código de la app y calculando los contrastes de sus colores. También la hemos probado
+con TalkBack en un móvil Android, sin apuntar el resultado de cada pantalla. No la ha revisado nadie de fuera. La revisaremos cada año y cada vez que cambie
+algo importante.</p>
 
 <h2>Avísanos</h2>
 <p>Si algo de la app no puedes usar, o crees que no cumple lo que dice esta página, escríbenos a

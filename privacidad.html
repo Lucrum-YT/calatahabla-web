@@ -12,26 +12,27 @@
 <header class="cabecera"><div class="dentro"><img src="icono.png" alt=""><a href="./">CalatayudHabla</a></div></header>
 <main class="dentro">
 <h1>Política de privacidad</h1>
-<p class="fecha">Versión 4 · 26 de diciembre de 2026</p>
+<p class="fecha">Versión 5 · 27 de diciembre de 2026</p>
 
-<p>Esta página explica qué datos tuyos usa la app <b>CalatayudHabla</b>, para qué, cuánto tiempo los guardamos, con quién
-se comparten y cómo puedes pedir que los veas, cambies o borres.</p>
-<p>Para abrir una cuenta vecinal te pedimos un correo y un apodo. Si haces un encargo o una reserva, el comercio recibirá
-el nombre que indiques y los datos de tu petición. Si pides como visitante necesitamos además tu teléfono; con cuenta,
-compartirlo es opcional. No hay publicidad. La app sí guarda algunas cosas de lo que haces en ella para funcionar: los
-puntos, la fiabilidad de los avisos y registros técnicos de seguridad, como se explica abajo.</p>
-
-<div class="recuadro" id="primera-version">
-<p><b>Por ahora, turismo y novedades.</b> Esta versión permite consultar el mapa, las rutas, las audioguías, las
-maquetas, los negocios, la farmacia de guardia, la agenda y las noticias sin registrarte. Puedes usar el mapa sin ubicación; si la activas, la app
-la usa en el teléfono y no la manda a nadie. Las descargas y las actualizaciones generan datos técnicos (la dirección IP
-y, en las actualizaciones, un número de la instalación) que detallamos más abajo, en «<a href="#proveedores">Proveedores que nos
-ayudan</a>». Todavía no se admiten pedidos ni publicaciones: lo único que puedes mandarnos es un correo a soporte o un
-aviso de algo ilegal con el <a href="denunciar.html">formulario de la web</a>. De esta página, lo que vale para esta
-versión es eso, lo que el teléfono guarda (<a href="#telefono">mira aquí</a>) y los proveedores que sirven los datos, las
-descargas y las actualizaciones. Lo de proponer eventos, las cuentas, los avisos, el foro, el debate, el empleo y los pedidos se
-aplicará cuando esas partes lleguen a la app, y te lo diremos.</p>
+<div class="recuadro" id="resumen">
+<p><b>En pocas palabras</b> (la app de hoy)</p>
+<ul>
+  <li>La app se usa sin cuenta. No te pide tu nombre, tu correo ni tu teléfono.</li>
+  <li>Si dejas que vea dónde estás, eso se queda en tu teléfono.</li>
+  <li>Al conectarse a internet, los servidores ven tu dirección IP, como en cualquier web.</li>
+  <li>Expo y Google reciben además un número al azar de la instalación. No dice quién eres.</li>
+  <li>Los lugares que visitas y las audioguías que guardas se quedan en tu teléfono.</li>
+  <li>No hay publicidad y no vendemos datos.</li>
+  <li>Si nos escribes, guardamos tu mensaje para contestarte.</li>
+  <li>Lo que hay en tu teléfono se borra al desinstalar la app.</li>
+  <li>Puedes preguntar por tus datos o pedir que los borremos en <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>.</li>
+</ul>
 </div>
+
+<p id="primera-version">Esta página tiene dos partes. La primera cuenta <b>lo que hay hoy</b>: el mapa, las rutas, las audioguías, las
+maquetas, los negocios, la farmacia de guardia, la agenda y las noticias, sin cuenta. La segunda cuenta
+<b><a href="#mas-adelante">lo que llegará más adelante</a></b> (cuentas, avisos, foro, empleo y pedidos): todavía no vale para la app de
+Google Play. Si estás probando con nosotros una versión con cuenta, las dos valen para ti.</p>
 
 <h2>Quién es el responsable</h2>
 <div class="recuadro">
@@ -44,7 +45,120 @@ aplicará cuando esas partes lleguen a la app, y te lo diremos.</p>
 <p>No tenemos delegado de protección de datos porque la ley no nos lo exige: no tratamos datos a gran escala ni datos
 especialmente protegidos como actividad principal. Si eso cambia, lo nombraremos y lo diremos aquí.</p>
 
-<h2>Qué datos usamos, para qué y por qué podemos</h2>
+<h2>Qué datos usamos hoy, para qué y por qué podemos</h2>
+<div class="tabla"><table>
+<thead><tr><th>Datos</th><th>Para qué</th><th>Base legal</th><th>Cuánto tiempo</th></tr></thead>
+<tbody>
+<tr><td>Tu ubicación, si das permiso</td><td>Enseñarte dónde estás, guiarte en las rutas, decirte lo que hay cerca y marcar los lugares que visitas</td><td>Tu permiso en el teléfono (art. 6.1.a RGPD)</td><td>No sale de tu teléfono y no guardamos por dónde te mueves. Solo se usa con la app abierta</td></tr>
+<tr><td>Datos técnicos de la conexión: la dirección IP y qué se pide (un mapa, una audioguía, las noticias…)</td><td>Que lo que pides llegue a tu teléfono, y la seguridad del servidor</td><td>Interés legítimo en que la app funcione y sea segura (art. 6.1.f)</td><td>Nuestro servidor (Supabase) guarda la dirección IP unos días en sus registros técnicos</td></tr>
+<tr><td>Un número al azar de la instalación, que usa Expo, y el texto del fallo si una actualización no arranca</td><td>Que las actualizaciones lleguen, saber si se instalan o fallan y repartirlas por tandas</td><td>Interés legítimo en tener la app al día (art. 6.1.f)</td><td>El texto del fallo, 3 días. Lo demás, lo que diga el contrato de Expo</td></tr>
+<tr><td>En Android, otro número al azar de la instalación, que crea la pieza de notificaciones de Google (Firebase)</td><td>Es parte del arranque de esa pieza. Hoy no mandamos notificaciones ni lo usamos para nada</td><td>Interés legítimo (art. 6.1.f)</td><td>En el teléfono, hasta que borras la app o sus datos. En Google, lo que digan sus plazos</td></tr>
+<tr><td>Lo que nos escribes a soporte (correo, mensaje y adjuntos)</td><td>Contestarte y atender tus derechos</td><td>Prestarte el servicio y obligación legal (art. 6.1.c)</td><td>Hasta un año después de cerrar la consulta. Si pediste algo de tus derechos, guardamos aparte la prueba de que te contestamos mientras pueda reclamarse</td></tr>
+<tr><td>Si avisas de algo ilegal con el formulario de la web (sin cuenta): tu nombre, tu correo, lo que cuentas y una huella de tu conexión que cambia cada día (no la dirección)</td><td>Tramitar el aviso, confirmarte que lo hemos recibido y decirte qué decidimos; evitar envíos masivos</td><td>Obligación legal (Reglamento de Servicios Digitales, art. 16; art. 6.1.c)</td><td>6 meses desde que se decide; la huella de la conexión, 2 días. Los correos salen de nuestro buzón de Hostinger</td></tr>
+<tr><td>Negocios del mapa: nombre, dirección, teléfono, web y horario profesionales. Los sacamos de OpenStreetMap, de los datos abiertos del Gobierno de Aragón, del Punto de Acceso Nacional de la Dirección General de Tráfico (puntos de recarga), de la guía de Territorio Mudéjar y de la web del propio negocio, de su cadena o de su colegio profesional. Otros los encontramos en la guía de comercios del Ayuntamiento, y en diciembre de 2026 los comprobamos nosotros uno a uno</td><td>Que los vecinos y visitantes encuentren los negocios de la ciudad</td><td>Interés legítimo en dar a conocer los datos de contacto profesionales (art. 6.1.f RGPD y art. 19 LOPDGDD)</td><td>Mientras el negocio siga abierto. Si el negocio es tuyo y no quieres salir, o hay algo mal, escríbenos y lo quitamos o lo corregimos</td></tr>
+</tbody>
+</table></div>
+<p>En la app de hoy no se puede pedir, reservar ni publicar nada. Lo único que puedes mandarnos es un correo a soporte o un aviso
+de algo ilegal con el <a href="denunciar.html">formulario de la web</a>.</p>
+<p>Tus mensajes y tus avisos los ve el equipo de CalatayudHabla. Quien revisa un aviso de algo ilegal no ve tu correo. No vendemos tus
+datos. Solo los damos a los proveedores de abajo y, si la ley nos obliga, a las autoridades.</p>
+
+<h2 id="proveedores">Proveedores que nos ayudan</h2>
+<p>Para funcionar usamos estos servicios. Casi todos tratan datos por encargo nuestro; en los que usan alguno por su
+cuenta, lo decimos.</p>
+<ul>
+  <li><b>Supabase</b>: nuestro servidor. La base de datos, las fotos y las audioguías están en Irlanda (Unión Europea).</li>
+  <li><b>Expo</b> (Estados Unidos): nos sirve las actualizaciones de la app. Al abrirla (y al volver a ella
+  pasado un rato), tu teléfono pregunta a sus servidores si hay una versión nueva y la baja. Con cada pregunta le llegan
+  la dirección IP, el sistema del teléfono, la versión de la app, un número de la instalación que se crea al azar (no
+  sale de ningún dato tuyo) y, si una actualización falló al arrancar, el texto de ese fallo. Expo
+  borra los registros con el texto del fallo a los 3 días; de lo demás guarda un registro según su
+  contrato. No sabe qué haces en la app y no se usa para publicidad. No es opcional: sin eso la app no se
+  actualiza. Expo usa además datos agregados o sin identificar para mejorar sus servicios, como responsable aparte.</li>
+  <li><b>Google Firebase</b> (Estados Unidos): la app para Android lleva dentro una pieza de Google que sirve para las notificaciones. Aunque
+  esta versión no manda ninguna, al abrir la app esa pieza puede crear un número al azar para esa instalación, guardarlo en el teléfono y
+  mandarlo a Google, que ve también tu dirección IP. No lo usamos para saber quién eres ni para publicidad.</li>
+  <li><b>Hostinger</b> (Unión Europea): nuestro buzón de correo. Recibe lo que escribes a soporte, con sus adjuntos, y manda las respuestas.
+  Algunas empresas que le ayudan (por ejemplo, a filtrar o repartir el correo) pueden tratar datos fuera de la Unión Europea.</li>
+  <li><b>Google Drive</b> (Google Workspace): guarda nuestras copias de seguridad (<a href="#copias">mira aquí</a>).</li>
+  <li><b>GitHub Pages</b> (Estados Unidos): aloja esta web, que no usa cookies. GitHub guarda por su cuenta, por seguridad, la dirección IP de
+  quien la visita; nosotros no vemos esos datos. Lo explica su
+  <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaración de privacidad</a>.
+  Lo que escribes en el formulario para avisar de algo ilegal no va a GitHub: va directamente a nuestro servidor (Supabase).</li>
+</ul>
+<div class="tabla"><table>
+<thead><tr><th>Proveedor</th><th>Dónde puede tratar datos</th><th>Garantía</th></tr></thead>
+<tbody>
+<tr><td>Supabase</td><td>Irlanda (UE); su soporte, también fuera</td><td>Cláusulas contractuales tipo de la Comisión Europea</td></tr>
+<tr><td>Expo</td><td>Estados Unidos</td><td>Cláusulas contractuales tipo de la Comisión Europea, incluidas en sus condiciones de uso. Expo declara además que está en el Marco de Privacidad de Datos UE-EE. UU.</td></tr>
+<tr><td>Google (Firebase, Drive y, más adelante, Cloud Vision y Gemini)</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
+<tr><td>Hostinger</td><td>Unión Europea; algunas empresas que le ayudan, también fuera</td><td>Cláusulas contractuales tipo de la Comisión Europea</td></tr>
+<tr><td>GitHub</td><td>Estados Unidos</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
+<tr><td>Cloudflare (más adelante)</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
+</tbody>
+</table></div>
+<p>Puedes pedirnos una copia de estas garantías en <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>.</p>
+<p>Para el tiempo y las gasolineras, tu teléfono pregunta directamente a dos servicios públicos: el Instituto Meteorológico de
+Noruega y el Ministerio para la Transición Ecológica. Ven la dirección IP de tu teléfono, como cualquier página web, y la tratan por su cuenta. La
+pregunta es siempre la misma, la de la ciudad de Calatayud, nunca tu posición. La farmacia de guardia la calcula la
+app con el calendario del Ayuntamiento, sin preguntar a nadie.</p>
+<p>Si pulsas «Cómo llegar», una web, un teléfono o «Compartir», se abre otra aplicación (Google Maps, el navegador, WhatsApp…) con sus propias
+reglas. A Google Maps le pasamos el sitio al que vas, no dónde estás.</p>
+
+<h2 id="copias">Copias de seguridad</h2>
+<p>Hacemos copias de la base de datos y de las fotos y los audios publicados, por si algo se estropea. Las guardamos en un ordenador nuestro y en
+Google Drive, y conservamos solo las cuatro últimas. Lo que se borra puede seguir en esas copias hasta que las cambiamos por otras
+más nuevas. Si tuviéramos que usar una, repasaríamos los borrados que nos consten.</p>
+
+<h2 id="telefono">Lo que se guarda en tu teléfono</h2>
+<p>La app no usa cookies ni identificadores de publicidad. Guarda en tu teléfono solo lo que
+necesita para funcionar, y no se lo manda a nadie, salvo lo que se dice al final de la lista:</p>
+<ul>
+  <li>los lugares que has visitado y la ruta que llevas a medias;</li>
+  <li>las audioguías, para oírlas sin conexión (hasta 60 MB; las más antiguas se borran solas);</li>
+  <li>las maquetas en 3D ya preparadas, para que se abran antes (hasta 80 MB; se borran al actualizarse la app);</li>
+  <li>el idioma de la app, si lo cambias;</li>
+  <li>qué partes de la app están abiertas y qué fotos no se enseñan (lo dice nuestro servidor);</li>
+  <li>pequeñas marcas para no repetirte lo que ya viste, como el permiso de ubicación.</li>
+</ul>
+<p><b>Estos sí salen del teléfono:</b> el número de la instalación que usa Expo para las actualizaciones y, en Android, el que crea la pieza de
+notificaciones de Google (mira «<a href="#proveedores">Proveedores que nos ayudan</a>»).</p>
+<p>Todo se borra al desinstalar la app o al borrar sus datos en los ajustes del teléfono (Ajustes › Aplicaciones ›
+CalatayudHabla › Almacenamiento › Borrar datos). La app no entra en la copia
+de seguridad automática del teléfono: si cambias de móvil, no pasa al nuevo.</p>
+
+<h2 id="notificaciones">Notificaciones</h2>
+<p>La app de hoy no manda notificaciones ni te pide permiso para mandarlas.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes pedir ver tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte a él. Escribe a
+<a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>. Si no podemos saber que eres tú, te pediremos algo más, solo lo justo. Te contestamos sin
+retrasos y en un mes como mucho. Si la petición es complicada o son muchas, podemos alargarlo dos meses más, y te lo
+diremos dentro del primer mes, con el motivo.</p>
+<p>Sin cuenta, casi nada de lo que tenemos dice quién eres: seguramente no podremos saber qué conexión era la tuya.</p>
+<p>El permiso de la ubicación lo puedes quitar cuando quieras en los ajustes del teléfono. Te puedes oponer a lo que hacemos por interés legítimo escribiéndonos.</p>
+<p>Si algo publicado en la app habla de ti o de tu negocio, también puedes escribirnos para que lo revisemos.</p>
+<p>Si crees que no hemos atendido bien tus datos, puedes reclamar ante la
+<a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+
+<h2>Seguridad</h2>
+<p>La conexión va cifrada. Si hubiera un problema de seguridad que afectara a tus datos, te avisaríamos como manda la ley.</p>
+
+<h2>Cambios</h2>
+<p>Si cambiamos algo importante, lo pondremos aquí con su fecha y, si tienes cuenta, te avisaremos en la app antes de que
+cuente. La fecha de arriba dice cuál es la versión vigente.</p>
+<p>Si la app pasa a otra empresa o a una administración (por ejemplo, un ayuntamiento), lo diremos antes, con quién
+será el nuevo responsable de los datos; si tienes cuenta, podrás borrarla antes si no quieres seguir. Si la app cierra, lo
+avisaremos al menos 30 días antes y borraremos los datos cuando acaben los plazos de esta política.</p>
+
+<h2 id="mas-adelante">Lo que llegará más adelante (todavía cerrado)</h2>
+<p class="recuadro">Nada de esta parte está abierto en la app de Google Play. Lo contamos ya para que sepas cómo será. Cada cosa empezará a
+valer cuando llegue a la app, y antes repasaremos esta página.</p>
+<p>Para abrir una cuenta vecinal te pediremos un correo y un apodo. Si haces un encargo o una reserva, el comercio recibirá
+el nombre que indiques y los datos de tu petición. Si pides como visitante necesitaremos además tu teléfono; con cuenta,
+compartirlo será opcional.</p>
+
+<h3>Qué datos, para qué y cuánto tiempo</h3>
 <div class="tabla"><table>
 <thead><tr><th>Datos</th><th>Para qué</th><th>Base legal</th><th>Cuánto tiempo</th></tr></thead>
 <tbody>
@@ -54,11 +168,10 @@ especialmente protegidos como actividad principal. Si eso cambia, lo nombraremos
 <tr><td>Tus confirmaciones, votos, apoyos y denuncias</td><td>Calcular la fiabilidad de los avisos, evitar votar dos veces y moderar</td><td>Prestarte el servicio e interés legítimo en mantener la app limpia (art. 6.1.f)</td><td>Hasta que borres la cuenta, o se borre lo votado o confirmado; las denuncias, 6 meses después de revisarlas. Si el administrador les dio la razón o no, 90 días (para que las denuncias en falso no oculten nada solas)</td></tr>
 <tr><td>Los temas del foro que sigues</td><td>Avisarte de sus respuestas nuevas</td><td>Prestarte el servicio</td><td>Hasta que dejes de seguirlos, se borre el tema o borres la cuenta</td></tr>
 <tr><td>Lo que escribes en el foro y el debate</td><td>Publicarlo con tu apodo</td><td>Prestarte el servicio</td><td>Mientras el servicio esté activo; si borras tu cuenta, se borra, salvo que digas que se quede (sin tu nombre). Lo que se borra (tú o un moderador) desaparece del todo a los 90 días, o al revisar sus denuncias si las tiene</td></tr>
-<tr><td>Si avisas de algo ilegal con el formulario de la web (sin cuenta): tu nombre, tu correo, lo que cuentas y una huella de tu conexión que cambia cada día (no la dirección)</td><td>Tramitar el aviso, confirmarte que lo hemos recibido y decirte qué decidimos; evitar envíos masivos</td><td>Obligación legal (Reglamento de Servicios Digitales, art. 16; art. 6.1.c)</td><td>6 meses desde que se decide; la huella de la conexión, 2 días. Los correos salen de nuestro buzón de Hostinger</td></tr>
 <tr><td>Los vecinos que decides no ver y las denuncias que haces a un vecino</td><td>No enseñarte lo que escriben y que un moderador revise las denuncias</td><td>Prestarte el servicio e interés legítimo en mantener la app limpia (art. 6.1.f)</td><td>Hasta que vuelvas a verlo o borres la cuenta; la denuncia, 12 meses después de revisarla</td></tr>
 <tr><td>Lo que decide un moderador sobre una publicación (quién, cuándo, qué, por qué y una copia del texto)</td><td>Poder explicar la decisión, atender una reclamación o lo que pida un juzgado</td><td>Obligación legal (Reglamento de Servicios Digitales, art. 17) e interés legítimo</td><td>12 meses (la copia del texto, 6 meses); el de un castigo, mientras dure</td></tr>
 <tr><td>Eventos de la agenda y puntos del mapa que propones</td><td>Que un administrador los revise y, si valen, publicarlos</td><td>Prestarte el servicio</td><td>Lo publicado, mientras esté en la app. Si se rechaza, se borra a los 30 días</td></tr>
-<tr><td>Tu ubicación</td><td>Enseñarte lo que pasa cerca, comprobar que estás a menos de 50 m al confirmar un aviso y que estás en Calatayud para opinar en el debate y el foro</td><td>Tu permiso en el teléfono (art. 6.1.a)</td><td>No se guarda: solo se usa con la app abierta. Solo se guardan el punto de un aviso que publicas y el día y la hora de la última vez que la app te vio en Calatayud (sin el sitio), que se borra con tu cuenta. Ese día y hora se apuntan como mucho una vez cada 6 horas, cuando la app lee tu posición dentro de Calatayud. Para el debate y el foro no hace falta la ubicación: puedes decir tú que estás en Calatayud («Tú › Estoy en Calatayud»), y entonces se guarda el día y la hora en que lo dijiste y que fue declarado por ti</td></tr>
+<tr><td>Tu ubicación, además de lo de hoy</td><td>Comprobar que estás a menos de 50 m al confirmar un aviso y que estás en Calatayud para opinar en el debate y el foro</td><td>Tu permiso en el teléfono (art. 6.1.a)</td><td>Se guardan el punto de un aviso que publicas y el día y la hora de la última vez que la app te vio en Calatayud (sin el sitio), como mucho una vez cada 6 horas. Ese día y hora se borran a los 14 días o con tu cuenta. Para el debate y el foro no hace falta la ubicación: puedes decir tú que estás en Calatayud («Tú › Estoy en Calatayud»), y entonces se guarda, el mismo tiempo, cuándo lo dijiste y que lo dijiste tú</td></tr>
 <tr><td>Anuncios de empleo y servicios, con el contacto que pongas</td><td>Publicarlos en el tablón</td><td>Prestarte el servicio</td><td>Hasta 90 días después de que acaben o los quites</td></tr>
 <tr><td>«Me interesa» en un anuncio: tu mensaje y tu contacto</td><td>Que el anunciante pueda escribirte</td><td>Tu consentimiento, al marcar la casilla antes de enviarlo (art. 6.1.a)</td><td>Hasta que lo retires desde el anuncio o, si no, 30 días después de que acabe el anuncio (180 como mucho)</td></tr>
 <tr><td>Encargos, citas y reservas de mesa: el nombre que pones («a nombre de»), lo que pides, la nota y la hora</td><td>Que el comercio pueda atenderte y guarde constancia de lo que le pidieron</td><td>Prestarte el servicio</td><td>90 días después del último cambio. Si borras tu cuenta (o se borra tu cuenta de visita), el comercio conserva su copia hasta entonces, sin tu cuenta ni tu teléfono</td></tr>
@@ -66,8 +179,6 @@ especialmente protegidos como actividad principal. Si eso cambia, lo nombraremos
 <tr><td>Si al pedir marcas «Dar mi teléfono al comercio»: tu teléfono</td><td>Que ese comercio pueda llamarte por ese pedido</td><td>Tu consentimiento, al marcar la casilla (art. 6.1.a)</td><td>Solo va en ese pedido y se borra al día siguiente de acabar (o antes, si se borra el pedido)</td></tr>
 <tr><td>Fichas de comercio: nombre, dirección, teléfono, horario, fotos</td><td>Enseñar el comercio en el mapa</td><td>Prestar el servicio al comercio</td><td>Hasta que el comercio la quite o borre su cuenta</td></tr>
 <tr><td>Si tienes un comercio: cuándo aceptaste las condiciones para comercios, para qué (la ficha, los encargos, las citas o las mesas) y qué versión</td><td>Poder demostrar qué condiciones aceptaste y cuándo</td><td>Cumplir una obligación legal (Reglamento europeo 2019/1150 y art. 28 RGPD) y prestar el servicio</td><td>Hasta que borres tu cuenta</td></tr>
-<tr><td>Negocios del mapa que nadie ha reclamado: nombre, dirección, teléfono y horario públicos, sacados de OpenStreetMap, de los datos abiertos del Gobierno de Aragón, de la guía de comercios del Ayuntamiento, de la guía de Territorio Mudéjar y de la web del propio negocio, de su cadena o de su colegio profesional</td><td>Que los vecinos y visitantes encuentren los negocios de la ciudad</td><td>Interés legítimo en dar a conocer los datos de contacto profesionales (art. 6.1.f RGPD y art. 19 LOPDGDD)</td><td>Mientras el negocio siga abierto. Si el negocio es tuyo y no quieres salir, escríbenos y lo quitamos</td></tr>
-<tr><td>Lo que nos escribes a soporte (correo, mensaje y adjuntos)</td><td>Contestarte y atender tus derechos</td><td>Prestarte el servicio y obligación legal (art. 6.1.c)</td><td>Hasta un año después de cerrar la consulta. Si pediste algo de tus derechos, guardamos aparte la prueba de que te contestamos mientras pueda reclamarse</td></tr>
 <tr><td>El identificador de tu teléfono para los avisos al móvil</td><td>Mandarte avisos de lo tuyo (tus avisos, tus temas, tus pedidos)</td><td>Tu permiso en el teléfono</td><td>Hasta que salgas de la cuenta o lleve 180 días sin usarse</td></tr>
 <tr><td>Datos técnicos: dirección IP y tipo de dispositivo al entrar, y la comprobación de «no soy un robot»</td><td>Seguridad y evitar abusos</td><td>Interés legítimo</td><td>Lo que dure tu sesión, y los registros de seguridad del proveedor</td></tr>
 <tr><td>Si borras tu cuenta teniendo faltas de «No vino»: una huella cifrada de tu correo (o, si pedías de visita, de tu teléfono) con esas faltas, y la pausa para pedir si un moderador la decidió</td><td>Que borrar la cuenta y crear otra no sirva para librarse de la pausa por no acudir a lo pedido</td><td>Interés legítimo (proteger a los comercios)</td><td>90 días desde cada falta</td></tr>
@@ -77,10 +188,9 @@ especialmente protegidos como actividad principal. Si eso cambia, lo nombraremos
 </table></div>
 <p>También guardamos cifras sumadas por meses (cuántas cuentas, pedidos o reservas ha habido), sin datos de nadie, para
 el informe de cada año.</p>
-<p>En tu teléfono, y solo allí, la app guarda tu sesión cifrada, el nombre y el teléfono que pusiste para pedir y los
-lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la app.</p>
 
-<h2>Quién ve tus datos</h2>
+
+<h3>Quién verá tus datos</h3>
 <ul>
   <li><b>Los demás vecinos</b> ven tu apodo, tus puntos y lo que publicas. Nunca ven tu correo.</li>
   <li><b>Los comercios</b> a los que pides algo ven el nombre que pones y lo que pides; nunca tu apodo ni tu cuenta. Si
@@ -94,14 +204,9 @@ lugares que has visitado. Se borran al salir de la cuenta o al desinstalar la ap
   código de seguridad de su teléfono. Una foto en la que se ve de cerca una cara o una matrícula no se publica hasta que
   un moderador la mira; si no la aprueba en 7 días, se borra.</li>
 </ul>
-<p>No vendemos tus datos. Los comunicamos al establecimiento o anunciante que eliges, a quienes pueden ver tus
-publicaciones y a los proveedores necesarios para cada función. Podemos comunicarlos a autoridades cuando exista
-obligación legal.</p>
 
-<h2 id="proveedores">Proveedores que nos ayudan</h2>
-<p>Para funcionar usamos estos servicios, que tratan datos por encargo nuestro:</p>
+<h3>Más proveedores</h3>
 <ul>
-  <li><b>Supabase</b>: base de datos, cuentas y fotos, guardadas en Irlanda (Unión Europea).</li>
   <li><b>Google Cloud Vision</b>: revisa automáticamente cada foto antes de publicarla, para frenar fotos violentas o para
   adultos y para ver si se reconoce de cerca la cara de alguien o una matrícula. La foto no se guarda en Google. Usamos su
   servicio general, que puede mirarla fuera de la Unión Europea, porque el europeo no busca caras.</li>
@@ -109,38 +214,11 @@ obligación legal.</p>
   Es inteligencia artificial y puede equivocarse: no guarda nada en la app por sí sola, y el comercio repasa la lista (lo
   dudoso sale marcado) antes de añadirla. No se usa para decidir nada sobre nadie.</li>
   <li><b>Expo</b> y <b>Google Firebase</b> (los dos, de Estados Unidos): hacen llegar los avisos al móvil (el identificador del teléfono y el texto del aviso). Los avisos de pedidos que le llegan a un comercio no llevan tu nombre ni lo que pides: solo qué es y cuándo.</li>
-  <li><b>Expo</b> (Estados Unidos), además, nos sirve las actualizaciones de la app: al abrirla (y al volver a ella
-  pasado un rato), tu teléfono pregunta a sus servidores si hay una versión nueva y la baja. Con cada pregunta le llegan
-  la dirección IP, el sistema del teléfono, la versión de la app, un número de la instalación que la app crea al azar (no
-  sale del teléfono ni de tu cuenta) y, si una actualización falló al arrancar, el texto de ese fallo. Sirve para que la
-  actualización llegue, para saber en cuántos teléfonos se ha instalado o ha fallado y para repartirla por tandas. Expo
-  borra los registros con el texto del fallo a los 3 días; de lo demás guarda un registro de cada pregunta según su
-  contrato. No ve tu cuenta ni lo que haces en la app, y no se usa para publicidad. No es opcional: sin eso la app no se
-  actualiza.</li>
-  <li><b>Cloudflare Turnstile</b> (Estados Unidos): comprueba que no eres un robot al crear cuenta, entrar o pedir de visita (dirección IP y señales del navegador). Cloudflare usa también parte de esos datos para sus propios fines (mejorar su detección de robots y la seguridad de su red), como responsable aparte: lo explica su <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener">política de privacidad de Turnstile</a>. En la primera versión no se usa.</li>
-  <li><b>Hostinger</b> (Unión Europea): manda los correos con los códigos y recibe los de soporte, con sus mensajes y adjuntos.</li>
-  <li><b>GitHub Pages</b> (Estados Unidos): aloja esta web, que no usa cookies. Guarda la dirección IP de quien la visita,
-  por seguridad. El formulario para avisar de algo ilegal está en esta web, pero lo que escribes no va a GitHub: va
-  directamente a nuestro servidor (Supabase, en la Unión Europea).</li>
+  <li><b>Cloudflare Turnstile</b> (Estados Unidos): comprueba que no eres un robot al crear cuenta, entrar o pedir de visita (dirección IP y señales del navegador). Cloudflare usa también parte de esos datos para sus propios fines (mejorar su detección de robots y la seguridad de su red), como responsable aparte: lo explica su <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener">política de privacidad de Turnstile</a>.</li>
+  <li><b>Hostinger</b> mandará también los correos con los códigos de tu cuenta.</li>
 </ul>
-<div class="tabla"><table>
-<thead><tr><th>Proveedor</th><th>Dónde puede tratar datos</th><th>Garantía</th></tr></thead>
-<tbody>
-<tr><td>Supabase</td><td>Irlanda (UE); su soporte, también fuera</td><td>Cláusulas contractuales tipo de la Comisión Europea</td></tr>
-<tr><td>Google (Cloud Vision, Gemini y Firebase)</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
-<tr><td>Expo (avisos al móvil y actualizaciones)</td><td>Estados Unidos</td><td>Cláusulas contractuales tipo</td></tr>
-<tr><td>Cloudflare</td><td>Estados Unidos y otros países</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
-<tr><td>Hostinger</td><td>Unión Europea</td><td>No sale de la UE</td></tr>
-<tr><td>GitHub</td><td>Estados Unidos</td><td>Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo</td></tr>
-</tbody>
-</table></div>
-<p>Puedes pedirnos una copia de estas garantías en <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>.</p>
-<p>Para el tiempo y las gasolineras, tu teléfono pregunta directamente a sus servicios públicos (el Instituto Meteorológico de Noruega y el
-Ministerio). Ven la dirección IP de tu teléfono, como cualquier página web, y siempre el mismo punto o código: el de
-la ciudad de Calatayud, nunca tu posición. La farmacia de guardia la calcula la
-app con el calendario del Ayuntamiento, sin preguntar a nadie.</p>
 
-<h2 id="automatico">Lo que se decide solo</h2>
+<h3 id="automatico">Lo que se decidirá solo</h3>
 <p>Algunas cosas las hace la app sola, con reglas fijas y sin que nadie las mire en ese momento. No hay ninguna que
 decida sobre ti con efectos jurídicos sin que puedas pedir que la mire una persona:</p>
 <ul>
@@ -170,7 +248,7 @@ decida sobre ti con efectos jurídicos sin que puedas pedir que la mire una pers
 equipo, podrás explicar tu punto de vista y, si nos equivocamos, lo deshacemos. Las reglas están en las
 <a href="condiciones.html">condiciones de uso</a> y en la guía de la app.</p>
 
-<h2>Edad</h2>
+<h3>Edad</h3>
 <p>Para crear una cuenta hay que tener 14 años o más. Al crearla te preguntamos tu edad y guardamos solo el tramo (14 o
 15, 16 o 17, 18 o más), nunca tu fecha de nacimiento, en un sitio que no ven los demás vecinos. Lo usamos para no dejar
 a los menores lo que no es para ellos: en Empleo, apuntarse a ofertas y buscar trabajo desde los 16, y publicar ofertas o
@@ -180,69 +258,45 @@ normas de trabajo de menores). Se borra con tu cuenta y sale en «Copia de mis d
 de alguien menor de 14, la borraremos; si eres madre, padre o tutor y crees que tu hijo o hija tiene una cuenta,
 escríbenos a <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a>.</p>
 
-<h2>Tus derechos</h2>
-<p>Puedes pedir ver tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte a él. Escribe a
-<a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> desde el correo de tu cuenta (o, si pediste de
-visita, di tu teléfono). Si no podemos saber que eres tú, te pediremos algo más, solo lo justo. Te contestamos sin
-retrasos y en un mes como mucho; si la petición es complicada o son muchas, podemos alargarlo dos meses más, y te lo
-diremos dentro del primer mes, con el motivo.</p>
+<h3>Tus derechos, con cuenta</h3>
+<p>Escríbenos desde el correo de tu cuenta (o, si pediste de visita, di tu teléfono). Tampoco hará falta escribir: «Tú › Copia de mis datos» te da
+todo lo que guardamos de tu cuenta, y «Tú › Borrar mi cuenta» la borra (mira <a href="borrar-cuenta.html">Borrar tu cuenta</a>).</p>
 <p>Lo que aceptaste marcando una casilla o dando un permiso en el teléfono (la ubicación, los avisos al móvil, «Me
-interesa», «Dar mi teléfono al comercio») lo puedes retirar igual de fácil: quitando el permiso en el teléfono o
-retirándolo en la app. Y te puedes oponer a lo que hacemos por interés legítimo escribiéndonos.</p>
-<p>Para ver tus datos y llevártelos tampoco hace falta escribir: en la app, «Tú › Copia de mis datos» te da todo lo que
-guardamos de tu cuenta, en un texto que puedes mandarte por correo o guardar.</p>
-<p>Para borrar tu cuenta no hace falta escribir: se hace desde la app, en «Tú › Borrar mi cuenta». Está todo explicado en
-<a href="borrar-cuenta.html">Borrar tu cuenta</a>.</p>
-<p>Si algo publicado en la app habla de ti, aunque no tengas cuenta, también puedes escribirnos para que lo revisemos.</p>
-<p>Si crees que no hemos atendido bien tus datos, puedes reclamar ante la
-<a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+interesa», «Dar mi teléfono al comercio») lo podrás retirar igual de fácil: quitando el permiso en el teléfono o
+retirándolo en la app.</p>
 
-<h2 id="telefono">Lo que se guarda en tu teléfono</h2>
-<p>La app no usa cookies ni identificadores de publicidad. Guarda en tu teléfono, sin mandarlo a nadie, solo lo que
-necesita para funcionar:</p>
+<h3>Lo que guardará además tu teléfono</h3>
 <ul>
   <li>tu sesión, cifrada, para que no tengas que entrar cada vez;</li>
-  <li>si pides en comercios: el nombre «A nombre de» y, si lo pusiste, tu teléfono, para no tener que escribirlos otra vez;</li>
-  <li>los lugares que has visitado, la ruta que llevas a medias y las audioguías que guardas para oírlas sin conexión
-  (hasta 60 MB; las más antiguas se borran solas);</li>
-  <li>las maquetas en 3D ya preparadas, para que se abran antes (hasta 80 MB; se borran al actualizarse la app);</li>
+  <li>si pides en comercios: el nombre «A nombre de» y, si lo pusiste, tu teléfono;</li>
+  <li>el contacto que pusiste la última vez en «Me interesa»;</li>
   <li>si tienes comercio, si entraste por última vez como comercio o como vecino;</li>
   <li>una foto que estabas haciendo para un aviso, si el teléfono cerró la app antes de mandarla (se borra al usarla);</li>
-  <li>el idioma de la app, si lo cambias;</li>
-  <li>pequeñas marcas para no repetirte lo que ya viste: la bienvenida, el permiso de ubicación ofrecido y el contacto que
-  pusiste la última vez en «Me interesa».</li>
+  <li>si activas las notificaciones, el código de tu móvil, que guardamos también en nuestro servidor;</li>
+  <li>si dijiste que sí o que no a los avisos de ofertas de los negocios que guardas.</li>
 </ul>
-<p>Todo se borra al desinstalar la app o al borrar sus datos en los ajustes del teléfono (Ajustes › Aplicaciones ›
-CalatayudHabla › Almacenamiento › Borrar datos); lo de tu cuenta, también al salir de ella. La app no entra en la copia
-de seguridad automática del teléfono: si cambias de móvil, no pasa al nuevo.</p>
+<p>Lo de tu cuenta se borrará al salir de ella. De la contraseña solo guardaremos una huella que no permite leerla.</p>
 
-<h2 id="notificaciones">Notificaciones</h2>
-<p>Solo te mandamos notificaciones si lo permites en el teléfono, y nunca son publicidad: son de lo tuyo (tus avisos, tus
-temas del foro, tus pedidos, la pregunta de la semana). En «Tú › Notificaciones» eliges qué tipos quieres. Las que te
+<h3>Notificaciones de lo tuyo</h3>
+<p>Solo te mandaremos notificaciones si lo permites en el teléfono. Son de lo tuyo (tus avisos, tus
+temas del foro, tus pedidos, la pregunta de la semana). Las ofertas de los negocios que guardas solo te llegarán si dices que sí. En «Tú › Notificaciones» eliges qué tipos quieres. Las que te
 dicen que hemos quitado, ocultado o no publicado algo tuyo, o que tu cuenta está bloqueada, te llegan aunque hayas
 apagado los demás tipos, porque la ley nos obliga a decírtelo; también las tienes en «Tú › Decisiones de moderación».</p>
 
-<h2>Seguridad</h2>
-<p>La conexión va cifrada, de la contraseña solo guardamos una huella que no permite leerla, tu sesión va cifrada en el teléfono y cada vecino solo puede
-leer lo suyo. Si hubiera un problema de seguridad que afectara a tus datos, te avisaríamos como manda la ley.</p>
-
-<h2>Cambios</h2>
-<p>Si cambiamos esta política, lo diremos en la app antes de que el cambio cuente. La fecha de arriba dice cuál es la
-versión vigente.</p>
-<p>Si la app pasa a otra empresa o a una administración (por ejemplo, un ayuntamiento), te lo diremos antes, con quién
-será el nuevo responsable de tus datos, y podrás borrar tu cuenta antes si no quieres seguir. Si la app cierra, lo
-avisaremos al menos 30 días antes y borraremos los datos cuando acaben los plazos de esta política.</p>
-
 <h2 id="english">In English (for visitors)</h2>
-<p>CalatayudHabla is run by THE GREEN PILL SOCIEDAD LIMITADA (Zaragoza, Spain). The version available today lets you
-browse the map, walking routes, audio guides, 3D models, local businesses and the duty pharmacy without signing up. You
-can use the map without your location; if you turn it on, it is only used on your phone. Downloads and app updates
-create technical data (your IP address and, for updates, a random installation number sent to Expo) explained above.
-You cannot book, order or post anything yet. When bookings arrive, a visitor's name and phone number will be kept only so
-the business can serve them, and deleted 14 days after the last request. We do not sell your data or show ads. You can
-ask to access or delete your data at <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> (we answer in
-English) and complain to the <a href="https://www.aepd.es/en" rel="noopener">Spanish Data Protection Agency</a>. The
-Spanish text above is the binding version.</p>
+<p>CalatayudHabla is run by THE GREEN PILL SOCIEDAD LIMITADA (Zaragoza, Spain).</p>
+<ul>
+  <li>Today you can use the map, walking routes, audio guides, 3D models, local businesses, the duty pharmacy, the events calendar and local news
+  without signing up. You cannot book, order or post anything yet.</li>
+  <li>You can use the map without your location. If you turn it on, it is only used on your phone.</li>
+  <li>Downloads and app updates create technical data: your IP address and, for updates, a random installation number sent to Expo.</li>
+  <li>The Android app includes Google's notification component (Firebase Cloud Messaging). When you open the app it can create a random
+  installation number and send it to Google, even though this version sends no notifications.</li>
+  <li>We do not sell your data or show ads.</li>
+  <li>You can ask to access or delete your data at <a href="mailto:soporte@calatahabla.es">soporte@calatahabla.es</a> (we answer in
+  English) and complain to the <a href="https://www.aepd.es/en" rel="noopener">Spanish Data Protection Agency</a>.</li>
+</ul>
+<p>The Spanish text above is the binding version.</p>
 </main>
 <footer class="pie"><div class="dentro">
   <a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="condiciones.html">Condiciones de uso</a><a href="borrar-cuenta.html">Borrar tu cuenta</a><a href="datos.html">Datos abiertos</a><a href="accesibilidad.html">Accesibilidad</a><a href="denunciar.html">Avisar de algo ilegal</a>
